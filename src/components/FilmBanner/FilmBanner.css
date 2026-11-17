@@ -1,0 +1,130 @@
+/* FILMKVELD-BANNER */
+
+.film-banner {
+  animation: filmFadeIn 1.2s ease-out both;
+  position: relative;
+  min-height: 75vh;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  background-color: var(--cinema-surface);
+  border: 2px solid #a88c79;
+  border-radius: 30px;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.2);
+}
+
+/* Animasjon når banneret vises */
+
+@keyframes filmFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Bakgrunnsbilde */
+
+.film-banner > img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+.film-banner:hover > img {
+  transform: scale(1.05);
+}
+
+/* Mørkt lag over bildet */
+
+.film-banner::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(30, 25, 25, 0.94), rgba(30, 25, 25, 0.12));
+  pointer-events: none;
+}
+
+/* Tekstinnhold */
+
+.film-banner-content {
+  position: relative;
+  z-index: 1;
+  padding: 3.5rem;
+}
+
+.film-banner-content h2 {
+  font-size: clamp(3rem, 6vw, 6rem);
+  margin-bottom: 1rem;
+  max-width: 850px;
+  text-shadow: 0 3px 20px rgba(0, 0, 0, 0.45);
+}
+
+.film-banner-content p {
+  font-size: 1.2rem;
+  color: var(--cinema-cream);
+  max-width: 650px;
+}
+
+/* Påmeldingsknapp */
+
+.film-banner .film-button {
+  display: inline-block;
+  padding: 1rem 2rem;
+  margin-top: 1rem;
+  background-color: var(--cinema-orange);
+  color: #fff8ed;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+  border-radius: 999px;
+  transition: background-color 0.3s ease;
+}
+
+.film-banner .film-button:hover {
+  background-color: #a94734;
+}
+
+.film-banner .film-button:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 4px;
+}
+
+/* Mobilvisning – behold eksisterende regler */
+
+@media (max-width: 600px) {
+  .film-banner {
+    min-height: 400px;
+  }
+
+  .film-banner-content {
+    padding: 1.5rem;
+  }
+}
+
+/* Tilgjengelighet: redusert bevegelse */
+
+@media (prefers-reduced-motion: reduce) {
+  .film-banner {
+    animation: none;
+  }
+
+  .film-banner > img,
+  .film-banner .film-button {
+    transition: none;
+  }
+
+  .film-banner:hover > img {
+    transform: none;
+  }
+}

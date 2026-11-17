@@ -1,0 +1,68 @@
+/* Påmeldingsskjema */
+
+.registration-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-width: 500px;
+  margin-top: 2rem;
+  padding: 2rem;
+  background-color: var(--cinema-surface);
+  border: 1px solid var(--cinema-border);
+  border-radius: 22px;
+}
+
+.registration-form h2 {
+  margin-bottom: 1rem;
+}
+
+.registration-form label {
+  font-weight: bold;
+}
+
+.registration-form input {
+  width: 100%;
+  padding: 0.85rem;
+  background-color: #292827;
+  color: var(--cinema-cream);
+  border: 1px solid var(--cinema-border);
+  border-radius: 12px;
+  font-size: 1rem;
+}
+
+.registration-form input:focus {
+  outline: 2px solid var(--cinema-orange);
+  outline-offset: 2px;
+}
+
+.registration-form button {
+  margin-top: 1rem;
+  padding: 1rem;
+  background-color: var(--cinema-orange);
+  color: #fff8ed;
+  border: none;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.registration-form button:hover {
+  background-color: #a94734;
+}
+
+.registration-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.registration-form [role='status'] {
+  margin-top: 0.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .registration-form button {
+    transition: none;
+  }
+}

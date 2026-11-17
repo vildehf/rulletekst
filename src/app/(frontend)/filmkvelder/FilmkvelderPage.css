@@ -1,0 +1,34 @@
+/* Oversikt over filmkvelder */
+
+.film-night-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.film-night-card {
+  background-color: var(--cinema-purple);
+  border: 1px solid #766c8b;
+  border-radius: 22px;
+  padding: 1.5rem;
+}
+
+.film-night-card h2 {
+  margin-top: 0;
+}
+
+.film-night-card a {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.85rem 1.25rem;
+  background-color: var(--cinema-orange);
+  color: #fff8ed;
+  text-decoration: none;
+  border-radius: 999px;
+  font-weight: bold;
+}
+
+.film-night-card a:hover {
+  background-color: #a94734;
+}

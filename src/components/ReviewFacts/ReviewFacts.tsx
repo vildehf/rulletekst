@@ -1,0 +1,45 @@
+import './ReviewFacts.css'
+
+type ReviewFactsProps = {
+  rating: number
+  director?: string | null
+  duration?: number | null
+  ageRating?: number | null
+  actors?: string | null
+}
+
+export default function ReviewFacts({
+  rating,
+  director,
+  duration,
+  ageRating,
+  actors,
+}: ReviewFactsProps) {
+  return (
+    <div className="review-facts">
+      <h2>Om filmen</h2>
+
+      <p>
+        <strong>🎲 Terningkast:</strong>{' '}
+        <span className="review-rating">{['⚀', '⚁', '⚂', '⚃', '⚄', '⚅'][rating - 1]}</span> (
+        {rating}/6)
+      </p>
+
+      <p>
+        <strong>🎬 Regissør:</strong> {director}
+      </p>
+
+      <p>
+        <strong>⏱️ Varighet:</strong> {duration} minutter
+      </p>
+
+      <p>
+        <strong>🔞 Aldersgrense:</strong> {ageRating} år
+      </p>
+
+      <p>
+        <strong>⭐ Skuespillere:</strong> {actors}
+      </p>
+    </div>
+  )
+}

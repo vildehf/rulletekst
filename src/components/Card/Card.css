@@ -1,0 +1,70 @@
+/* Felles styling for artikkel- og anmeldelseskort */
+
+.content-grid .article-card,
+.content-grid .review-card {
+  min-width: 0;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  border: 1px solid rgba(255, 248, 237, 0.45);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/* Retrofarger */
+
+.content-grid :is(.article-card, .review-card):nth-child(3n + 1) {
+  background-color: #a94e3c;
+}
+
+.content-grid :is(.article-card, .review-card):nth-child(3n + 2) {
+  background-color: #514569;
+}
+
+.content-grid :is(.article-card, .review-card):nth-child(3n) {
+  background-color: #686664;
+}
+
+/* Tekst og lenker */
+
+.content-grid :is(.article-card, .review-card) :is(h3, p, a) {
+  color: #fff5e8;
+}
+
+.content-grid :is(.article-card, .review-card) a {
+  font-weight: bold;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+}
+
+/* Bilder */
+
+.content-grid :is(.article-card, .review-card) .article-image {
+  display: block;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  margin-bottom: 1.5rem;
+  border: 1px solid rgba(255, 248, 237, 0.5);
+  border-radius: 16px;
+}
+
+/* Hover-effekt */
+
+.content-grid :is(.article-card, .review-card):hover {
+  transform: translateY(-5px) rotate(-0.5deg);
+  border-color: #fff5e8;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .content-grid :is(.article-card, .review-card) {
+    transition: none;
+  }
+
+  .content-grid :is(.article-card, .review-card):hover {
+    transform: none;
+  }
+}

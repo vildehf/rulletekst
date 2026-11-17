@@ -1,0 +1,17 @@
+/* Hovedtittel på forsiden */
+
+.home-title {
+  font-size: clamp(3rem, 6vw, 6rem);
+  line-height: 1.05;
+  margin-bottom: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.045em;
+}
+
+/* Rutenett for artikler og anmeldelser */
+
+.content-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 1.5rem;
+}
