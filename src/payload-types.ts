@@ -250,6 +250,8 @@ export interface Event {
   slug?: string | null;
   description: string;
   date: string;
+  time?: string | null;
+  location?: string | null;
   image?: (number | null) | Media;
   updatedAt: string;
   createdAt: string;
@@ -443,6 +445,8 @@ export interface EventsSelect<T extends boolean = true> {
   slug?: T;
   description?: T;
   date?: T;
+  time?: T;
+  location?: T;
   image?: T;
   updatedAt?: T;
   createdAt?: T;

@@ -45,6 +45,10 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
 
       <p>Dato: {new Date(event.date).toLocaleDateString('nb-NO')}</p>
 
+      {event.time && <p>Klokkeslett: {event.time}</p>}
+
+      {event.location && <p>Sted: {event.location}</p>}
+
       {registrationOpen ? (
         <RegistrationForm eventId={event.id} />
       ) : (

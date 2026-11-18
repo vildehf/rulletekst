@@ -44,6 +44,10 @@ export default async function FilmkvelderPage() {
 
             <p>Dato: {new Date(event.date).toLocaleDateString('nb-NO')}</p>
 
+            {event.time && <p>Klokkeslett: {event.time}</p>}
+
+            {event.location && <p>Sted: {event.location}</p>}
+
             <p>{event.description}</p>
 
             {event.slug && <Link href={`/filmkvelder/${event.slug}`}>Les mer og meld deg på</Link>}

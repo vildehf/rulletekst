@@ -29,6 +29,22 @@ export const Events: CollectionConfig = {
       required: true,
     },
     {
+      name: 'time',
+      type: 'text',
+      label: 'Klokkeslett',
+      admin: {
+        placeholder: 'For eksempel 18:00',
+      },
+    },
+    {
+      name: 'location',
+      type: 'text',
+      label: 'Sted',
+      admin: {
+        placeholder: 'For eksempel Filmklubbens lokaler',
+      },
+    },
+    {
       name: 'image',
       type: 'upload',
       relationTo: 'media',
