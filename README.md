@@ -78,15 +78,6 @@ Ved oppstart med en ny, tom database vil eksisterende artikler, anmeldelser, fil
 
 En databasekopi er laget separat. Gjenoppretting bør gjøres med forsiktighet og testes før innlevering.
 
-## Produksjonsbygg
-
-Prosjektet har følgende kommandoer:
-
-- `npm run build`
-- `npm run start`
-
-Et fullstendig produksjonsbygg må kontrolleres før innlevering. Databasemigrasjoner må håndteres riktig.
-
 ## Administrasjon
 
 Payload CMS brukes til å administrere:

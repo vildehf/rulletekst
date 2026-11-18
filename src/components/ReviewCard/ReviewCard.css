@@ -1,2 +1,16 @@
-/* Egen styling for ReviewCard kan legges her senere. */
-/* Felles kortstyling ligger i ../Card/Card.css */
+/* Egen styling for anmeldelseskort */
+
+.review-card {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  .content-grid .review-card {
+    padding: 1rem;
+  }
+
+  .review-card h3 {
+    font-size: 1.4rem;
+    line-height: 1.2;
+  }
+}

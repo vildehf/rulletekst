@@ -118,6 +118,11 @@ main > .article-image {
     padding: 2rem 1.25rem;
   }
 
+  h1 {
+    font-size: clamp(2rem, 8vw, 3rem);
+    overflow-wrap: anywhere;
+  }
+
   section {
     margin-bottom: 3rem;
   }
