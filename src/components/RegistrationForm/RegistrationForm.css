@@ -66,3 +66,29 @@
     transition: none;
   }
 }
+
+/* Mobiltilpasning */
+
+@media (max-width: 600px) {
+  .registration-form {
+    width: 100%;
+    min-width: 0;
+    padding: 1.25rem;
+  }
+
+  .registration-form input,
+  .registration-form button {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .registration-form h2 {
+    font-size: 1.75rem;
+    overflow-wrap: anywhere;
+  }
+}
+
+.registration-form > * {
+  min-width: 0;
+  max-width: 100%;
+}
