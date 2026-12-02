@@ -29,6 +29,7 @@ Innholdet administreres gjennom Payload CMS.
 - Kontroll som hindrer dobbeltpåmelding til samme filmkveld
 - Forfatterinformasjon og publiseringsdato
 - Navigasjon mellom sidene
+- Responsivt design tilpasset mobil og desktop
 
 ## Slik starter du prosjektet lokalt
 
@@ -36,17 +37,19 @@ Innholdet administreres gjennom Payload CMS.
 
 Du trenger Node.js, npm og Docker Desktop.
 
+Anbefalt Node-versjon er angitt i `package.json`.
+
 ### 2. Installer avhengigheter
 
 Åpne terminalen i prosjektmappen og kjør:
 
-`npm install`
+`npm ci`
 
 ### 3. Konfigurer miljøvariabler
 
 Lag en fil som heter `.env`, basert på `.env.example`.
 
-Fyll inn følgende verdier:
+Fyll inn egne verdier for:
 
 - `PAYLOAD_SECRET`
 - `POSTGRES_USER`
@@ -55,9 +58,11 @@ Fyll inn følgende verdier:
 
 `DATABASE_URL` er allerede konfigurert i eksempelfilen for lokal utvikling.
 
-**Ikke legg passord eller hemmelige nøkler i README-filen.**
+Den originale `.env`-filen følger ikke med leveransen av sikkerhetshensyn.
 
 ### 4. Start databasen
+
+Start Docker Desktop og kjør:
 
 `docker compose up -d`
 
@@ -70,13 +75,25 @@ Fyll inn følgende verdier:
 - Nettside: http://localhost:3000
 - Payload CMS: http://localhost:3000/admin
 
+### 7. Opprett administratorbruker
+
+Ved første oppstart med en tom database vil Payload CMS vise et skjema for å opprette den første brukeren.
+
+Fyll inn e-postadresse, passord og eventuelt navn, og trykk på «Create».
+
+Du får deretter tilgang til adminpanelet og kan opprette innhold.
+
 ## Database og innhold
 
 Prosjektet bruker PostgreSQL gjennom Docker.
 
-Ved oppstart med en ny, tom database vil eksisterende artikler, anmeldelser, filmkvelder og brukere ikke automatisk følge med. Databasen må ha riktig struktur, og eventuelle eksisterende data må gjenopprettes fra en sikkerhetskopi.
+Databaseinnholdet følger ikke med eksamensleveransen. Ved oppstart med en ny database vil derfor artikler, filmanmeldelser, filmkvelder, brukere og forsideinnhold være tomme.
 
-En databasekopi er laget separat. Gjenoppretting bør gjøres med forsiktighet og testes før innlevering.
+Collections, felter, relasjoner og forsideblokker er definert i kildekoden.
+
+Nytt innhold kan opprettes gjennom Payload CMS. For å vise innhold på forsiden må ønskede blokker legges til under «Forside» i adminpanelet.
+
+Demonstrasjonsvideoen viser nettsiden og adminpanelet med eksisterende innhold.
 
 ## Administrasjon
 

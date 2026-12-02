@@ -16,18 +16,18 @@
     "start": "cross-env NODE_OPTIONS=--no-deprecation next start"
   },
   "dependencies": {
-    "@payloadcms/db-postgres": "3.92.0",
-    "@payloadcms/next": "3.92.0",
-    "@payloadcms/richtext-lexical": "3.92.0",
-    "@payloadcms/ui": "3.92.0",
+    "@payloadcms/db-postgres": "3.94.2",
+    "@payloadcms/next": "3.94.2",
+    "@payloadcms/richtext-lexical": "3.94.2",
+    "@payloadcms/ui": "3.94.2",
     "cross-env": "^7.0.3",
     "dotenv": "16.4.7",
     "graphql": "^16.8.1",
-    "next": "16.4.3",
-    "payload": "3.92.0",
+    "next": "16.4.6",
+    "payload": "3.94.2",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "sharp": "0.35.4"
+    "sharp": "0.35.6"
   },
   "devDependencies": {
     "@types/node": "26.6.5",
@@ -41,5 +41,8 @@
   },
   "engines": {
     "node": ">=24.22.1"
+  },
+  "overrides": {
+    "happy-dom": "21.0.4"
   }
 }
