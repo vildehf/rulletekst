@@ -11,21 +11,25 @@ export const Events: CollectionConfig = {
     {
       name: 'title',
       type: 'text',
+      label: 'Tittel',
       required: true,
     },
     {
       name: 'slug',
       type: 'text',
+      label: 'URL-navn (slug)',
       unique: true,
     },
     {
       name: 'description',
       type: 'textarea',
+      label: 'Beskrivelse',
       required: true,
     },
     {
       name: 'date',
       type: 'date',
+      label: 'Dato',
       required: true,
     },
     {
@@ -47,6 +51,7 @@ export const Events: CollectionConfig = {
     {
       name: 'image',
       type: 'upload',
+      label: 'Bilde',
       relationTo: 'media',
     },
   ],

@@ -2,6 +2,7 @@ import { getPayload } from 'payload'
 import config from '@payload-config'
 import { notFound } from 'next/navigation'
 import RegistrationForm from '@/components/RegistrationForm/RegistratonForm'
+import { getImage } from '@/utils/getImage'
 
 export const dynamic = 'force-dynamic'
 
@@ -25,6 +26,8 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
     notFound()
   }
 
+  const image = getImage(event.image)
+
   const today = new Date()
   today.setHours(0, 0, 0, 0)
 
@@ -37,8 +40,8 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
     <main>
       <h1>{event.title}</h1>
 
-      {event.image && typeof event.image !== 'number' && event.image.url && (
-        <img src={event.image.url} alt={event.image.alt || event.title} className="article-image" />
+      {image?.url && (
+        <img src={image.url} alt={image.alt || event.title} className="article-image" />
       )}
 
       <p>{event.description}</p>

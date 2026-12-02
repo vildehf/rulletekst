@@ -9,6 +9,7 @@ export const Media: CollectionConfig = {
     {
       name: 'alt',
       type: 'text',
+      label: 'Alternativ bildetekst',
       required: true,
     },
   ],

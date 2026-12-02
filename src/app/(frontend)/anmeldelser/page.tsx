@@ -1,7 +1,7 @@
-import Link from 'next/link'
 import { getPayload } from 'payload'
 import config from '@payload-config'
 import ReviewCard from '@/components/ReviewCard/ReviewCard'
+import { getImage } from '@/utils/getImage'
 
 export const dynamic = 'force-dynamic'
 
@@ -27,7 +27,7 @@ export default async function ReviewsPage() {
             rating={review.rating}
             director={review.director}
             publishedAt={review.publishedAt}
-            image={review.image && typeof review.image !== 'number' ? review.image : null}
+            image={getImage(review.image)}
           />
         ))}
       </div>

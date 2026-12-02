@@ -18,6 +18,7 @@ export const Users: CollectionConfig = {
       name: 'profileImage',
       type: 'upload',
       relationTo: 'media',
+      label: 'Portrett',
     },
   ],
 }

@@ -84,11 +84,13 @@ export const Registrations: CollectionConfig = {
     {
       name: 'name',
       type: 'text',
+      label: 'Fornavn og Etternavn',
       required: true,
     },
     {
       name: 'email',
       type: 'email',
+      label: 'E-postadresse',
       required: true,
     },
     {

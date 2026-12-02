@@ -3,6 +3,7 @@ import config from '@payload-config'
 import ArticleCard from '@/components/ArticleCard/ArticleCard'
 import ReviewCard from '@/components/ReviewCard/ReviewCard'
 import FilmBanner from '@/components/FilmBanner/FilmBanner'
+import { getImage } from '@/utils/getImage'
 import './HomePage.css'
 
 export const dynamic = 'force-dynamic'
@@ -10,21 +11,21 @@ export const dynamic = 'force-dynamic'
 export default async function HomePage() {
   const payload = await getPayload({ config })
 
-  const homePage = await payload.findGlobal({
-    slug: 'home-page',
-  })
-
-  const articles = await payload.find({
-    collection: 'articles',
-    sort: '-publishedAt',
-    limit: 3,
-  })
-
-  const reviews = await payload.find({
-    collection: 'reviews',
-    sort: '-publishedAt',
-    limit: 3,
-  })
+  const [homePage, articles, reviews] = await Promise.all([
+    payload.findGlobal({
+      slug: 'home-page',
+    }),
+    payload.find({
+      collection: 'articles',
+      sort: '-publishedAt',
+      limit: 3,
+    }),
+    payload.find({
+      collection: 'reviews',
+      sort: '-publishedAt',
+      limit: 3,
+    }),
+  ])
 
   return (
     <main>
@@ -55,7 +56,7 @@ export default async function HomePage() {
               title={event.title}
               description={event.description}
               slug={event.slug}
-              image={event.image && typeof event.image !== 'number' ? event.image : null}
+              image={getImage(event.image)}
             />
           )
         }
@@ -73,9 +74,7 @@ export default async function HomePage() {
                     title={article.title}
                     subtitle={article.subtitle}
                     slug={article.slug}
-                    image={
-                      article.image && typeof article.image !== 'number' ? article.image : null
-                    }
+                    image={getImage(article.image)}
                   />
                 ))}
               </div>
@@ -98,7 +97,7 @@ export default async function HomePage() {
                     rating={review.rating}
                     director={review.director}
                     publishedAt={review.publishedAt}
-                    image={review.image && typeof review.image !== 'number' ? review.image : null}
+                    image={getImage(review.image)}
                   />
                 ))}
               </div>

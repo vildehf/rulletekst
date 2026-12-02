@@ -1,7 +1,7 @@
 import { getPayload } from 'payload'
 import config from '@payload-config'
-import Link from 'next/link'
 import ArticleCard from '@/components/ArticleCard/ArticleCard'
+import { getImage } from '@/utils/getImage'
 
 export const dynamic = 'force-dynamic'
 
@@ -25,7 +25,7 @@ export default async function ArticlesPage() {
             title={article.title}
             subtitle={article.subtitle}
             slug={article.slug}
-            image={article.image && typeof article.image !== 'number' ? article.image : null}
+            image={getImage(article.image)}
           />
         ))}
       </div>
