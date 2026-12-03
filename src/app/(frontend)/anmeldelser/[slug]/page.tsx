@@ -41,6 +41,7 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
       )}
 
       <ReviewFacts
+        title={review.title}
         rating={review.rating}
         director={review.director}
         duration={review.duration}

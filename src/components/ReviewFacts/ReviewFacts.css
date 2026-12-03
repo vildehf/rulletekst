@@ -3,7 +3,7 @@
 .review-facts {
   background-color: var(--cinema-surface);
   border: 1px solid var(--cinema-border);
-  border-left: 5px solid var(--cinema-orange);
+  border-left: 5px solid var(--cinema-accent);
   border-radius: 20px;
   padding: 1.5rem 2rem;
   margin: 2rem 0;
@@ -20,14 +20,14 @@
 }
 
 .review-facts strong {
-  color: var(--cinema-cream);
+  color: var(--cinema-text);
 }
 
 /* Terningkast */
 
 .review-rating {
   font-size: 1.5rem;
-  color: var(--cinema-orange);
+  color: var(--cinema-accent);
   vertical-align: baseline;
   margin-left: 0.3rem;
   line-height: 1;

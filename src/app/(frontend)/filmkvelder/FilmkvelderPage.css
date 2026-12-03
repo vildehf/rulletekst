@@ -8,8 +8,8 @@
 }
 
 .film-night-card {
-  background-color: var(--cinema-purple);
-  border: 1px solid #766c8b;
+  background-color: var(--cinema-surface);
+  border: 1px solid var(--cinema-border);
   border-radius: 22px;
   padding: 1.5rem;
 }
@@ -22,13 +22,20 @@
   display: inline-block;
   margin-top: 1rem;
   padding: 0.85rem 1.25rem;
-  background-color: var(--cinema-orange);
-  color: #fff8ed;
+  background-color: var(--cinema-accent);
+  color: var(--cinema-surface);
   text-decoration: none;
   border-radius: 999px;
   font-weight: bold;
+  transition: background-color 0.3s ease;
 }
 
 .film-night-card a:hover {
-  background-color: #a94734;
+  background-color: var(--cinema-accent-hover);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .film-night-card a {
+    transition: none;
+  }
 }

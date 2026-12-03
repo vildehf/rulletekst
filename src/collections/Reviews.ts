@@ -1,4 +1,4 @@
-import type { CollectionConfig } from 'payload'
+import { slugField, type CollectionConfig } from 'payload'
 
 export const Reviews: CollectionConfig = {
   slug: 'reviews',
@@ -20,12 +20,7 @@ export const Reviews: CollectionConfig = {
       label: 'Filmbilde',
       relationTo: 'media',
     },
-    {
-      name: 'slug',
-      type: 'text',
-      label: 'URL-navn (slug)',
-      unique: true,
-    },
+    slugField(),
     {
       name: 'director',
       type: 'text',

@@ -1,4 +1,4 @@
-import type { CollectionConfig } from 'payload'
+import { slugField, type CollectionConfig } from 'payload'
 
 export const Events: CollectionConfig = {
   slug: 'events',
@@ -14,12 +14,7 @@ export const Events: CollectionConfig = {
       label: 'Tittel',
       required: true,
     },
-    {
-      name: 'slug',
-      type: 'text',
-      label: 'URL-navn (slug)',
-      unique: true,
-    },
+    slugField(),
     {
       name: 'description',
       type: 'textarea',

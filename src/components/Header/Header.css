@@ -2,17 +2,17 @@
   position: sticky;
   top: 0;
   z-index: 100;
-  background-color: #292827;
+  background-color: var(--cinema-surface);
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 2rem;
   padding: 1.5rem 5%;
-  border-bottom: 1px solid #706961;
+  border-bottom: 1px solid var(--cinema-border);
 }
 
 .header > a {
-  color: #f5f0e8;
+  color: var(--cinema-text);
   text-decoration: none;
   text-transform: uppercase;
   font-size: 1.3rem;
@@ -26,7 +26,7 @@
 }
 
 .header nav a {
-  color: #f5f0e8;
+  color: var(--cinema-text);
   text-decoration: none;
   text-transform: uppercase;
   font-size: 0.85rem;
@@ -36,11 +36,12 @@
 }
 
 .header nav a:hover {
-  color: #e63946;
+  color: var(--cinema-accent);
+  text-decoration: underline;
 }
 
 .header a:focus-visible {
-  outline: 2px solid #e63946;
+  outline: 2px solid var(--cinema-accent);
   outline-offset: 5px;
 }
 

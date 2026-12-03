@@ -3,13 +3,13 @@
 ======================================== */
 
 :root {
-  --cinema-bg: #292827;
-  --cinema-surface: #363332;
-  --cinema-cream: #ede9dd;
-  --cinema-muted: #c8c0b4;
-  --cinema-orange: #c65a43;
-  --cinema-purple: #514569;
-  --cinema-border: #706961;
+  --cinema-bg: #f5ebd8;
+  --cinema-surface: #fffaf0;
+  --cinema-text: #302820;
+  --cinema-muted: #625448;
+  --cinema-accent: #803034;
+  --cinema-accent-hover: #a64b50;
+  --cinema-border: #c89b52;
 }
 
 /* ========================================
@@ -30,7 +30,7 @@ body {
   margin: 0;
   min-height: 100vh;
   background-color: var(--cinema-bg);
-  color: var(--cinema-cream);
+  color: var(--cinema-text);
   font-family: 'Trebuchet MS', Arial, sans-serif;
 }
 
@@ -50,7 +50,7 @@ img {
 h1,
 h2,
 h3 {
-  color: var(--cinema-cream);
+  color: var(--cinema-text);
   font-family: Georgia, 'Times New Roman', serif;
   text-transform: none;
   letter-spacing: -0.035em;
@@ -136,4 +136,38 @@ main > .article-image {
   html {
     scroll-behavior: auto;
   }
+}
+
+/* Paginering */
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 3rem;
+}
+
+.pagination a {
+  padding: 0.75rem 1.5rem;
+  background-color: var(--cinema-accent);
+  color: var(--cinema-surface);
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.pagination a:hover {
+  background-color: var(--cinema-accent-hover);
+}
+
+.pagination a:focus-visible {
+  outline: 2px solid var(--cinema-accent);
+  outline-offset: 4px;
+}
+
+.pagination span {
+  color: var(--cinema-muted);
+  font-weight: bold;
 }

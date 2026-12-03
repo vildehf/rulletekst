@@ -23,23 +23,23 @@
 .registration-form input {
   width: 100%;
   padding: 0.85rem;
-  background-color: #292827;
-  color: var(--cinema-cream);
-  border: 1px solid var(--cinema-border);
+  background-color: var(--cinema-bg);
+  color: var(--cinema-text);
+  border: 1px solid #9a7950;
   border-radius: 12px;
   font-size: 1rem;
 }
 
 .registration-form input:focus {
-  outline: 2px solid var(--cinema-orange);
+  outline: 2px solid var(--cinema-accent);
   outline-offset: 2px;
 }
 
 .registration-form button {
   margin-top: 1rem;
   padding: 1rem;
-  background-color: var(--cinema-orange);
-  color: #fff8ed;
+  background-color: var(--cinema-accent);
+  color: var(--cinema-surface);
   border: none;
   border-radius: 999px;
   font-size: 1rem;
@@ -48,8 +48,8 @@
   transition: background 0.3s ease;
 }
 
-.registration-form button:hover {
-  background-color: #a94734;
+.registration-form button:hover:not(:disabled) {
+  background-color: var(--cinema-accent-hover);
 }
 
 .registration-form button:disabled {

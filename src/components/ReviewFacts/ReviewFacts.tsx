@@ -1,6 +1,7 @@
 import './ReviewFacts.css'
 
 type ReviewFactsProps = {
+  title: string
   rating: number
   director?: string | null
   duration?: number | null
@@ -9,6 +10,7 @@ type ReviewFactsProps = {
 }
 
 export default function ReviewFacts({
+  title,
   rating,
   director,
   duration,
@@ -18,6 +20,10 @@ export default function ReviewFacts({
   return (
     <div className="review-facts">
       <h2>Om filmen</h2>
+
+      <p>
+        <strong>🎞️ Filmtittel:</strong> {title}
+      </p>
 
       <p>
         <strong>🎲 Terningkast:</strong>{' '}
@@ -34,11 +40,11 @@ export default function ReviewFacts({
       </p>
 
       <p>
-        <strong>🔞 Aldersgrense:</strong> {ageRating} år
+        <strong>Aldersgrense:</strong> {ageRating} år
       </p>
 
       <p>
-        <strong>⭐ Skuespillere:</strong> {actors}
+        <strong>⭐ Hovedrolleinnehavere:</strong> {actors}
       </p>
     </div>
   )

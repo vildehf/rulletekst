@@ -1,4 +1,5 @@
 import type { CollectionConfig } from 'payload'
+import { slugField } from 'payload'
 
 export const Articles: CollectionConfig = {
   slug: 'articles',
@@ -14,12 +15,7 @@ export const Articles: CollectionConfig = {
       label: 'Tittel',
       required: true,
     },
-    {
-      name: 'slug',
-      type: 'text',
-      label: 'URL-navn (slug) ',
-      unique: true,
-    },
+    slugField(),
     {
       name: 'subtitle',
       type: 'text',

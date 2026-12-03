@@ -183,7 +183,11 @@ export interface Media {
 export interface Article {
   id: number;
   title: string;
-  slug?: string | null;
+  /**
+   * When enabled, the slug will auto-generate from the title field on save and autosave.
+   */
+  generateSlug?: boolean | null;
+  slug: string;
   subtitle?: string | null;
   image?: (number | null) | Media;
   content: {
@@ -214,7 +218,11 @@ export interface Review {
   id: number;
   title: string;
   image?: (number | null) | Media;
-  slug?: string | null;
+  /**
+   * When enabled, the slug will auto-generate from the title field on save and autosave.
+   */
+  generateSlug?: boolean | null;
+  slug: string;
   director: string;
   duration: number;
   ageRating: number;
@@ -247,7 +255,11 @@ export interface Review {
 export interface Event {
   id: number;
   title: string;
-  slug?: string | null;
+  /**
+   * When enabled, the slug will auto-generate from the title field on save and autosave.
+   */
+  generateSlug?: boolean | null;
+  slug: string;
   description: string;
   date: string;
   time?: string | null;
@@ -408,6 +420,7 @@ export interface MediaSelect<T extends boolean = true> {
  */
 export interface ArticlesSelect<T extends boolean = true> {
   title?: T;
+  generateSlug?: T;
   slug?: T;
   subtitle?: T;
   image?: T;
@@ -424,6 +437,7 @@ export interface ArticlesSelect<T extends boolean = true> {
 export interface ReviewsSelect<T extends boolean = true> {
   title?: T;
   image?: T;
+  generateSlug?: T;
   slug?: T;
   director?: T;
   duration?: T;
@@ -442,6 +456,7 @@ export interface ReviewsSelect<T extends boolean = true> {
  */
 export interface EventsSelect<T extends boolean = true> {
   title?: T;
+  generateSlug?: T;
   slug?: T;
   description?: T;
   date?: T;

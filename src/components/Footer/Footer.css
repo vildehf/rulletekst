@@ -1,13 +1,15 @@
 /* Footer */
 
 .site-footer {
-  background-color: #242221;
-  border-top: 2px solid var(--cinema-orange);
+  background-color: var(--cinema-surface);
+  border-top: 1px solid var(--cinema-border);
   padding: 3rem 5%;
   text-align: center;
+  color: var(--cinema-text);
 }
 
 .site-footer h3 {
+  color: var(--cinema-text);
   margin-top: 0;
   text-transform: uppercase;
 }

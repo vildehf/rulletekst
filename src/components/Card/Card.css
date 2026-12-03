@@ -5,39 +5,37 @@
   min-width: 0;
   padding: 1.5rem;
   margin-bottom: 1rem;
-  border: 1px solid rgba(255, 248, 237, 0.45);
-  border-radius: 24px;
+  background-color: var(--cinema-surface);
+  border: 1px solid var(--cinema-border);
+  border-radius: 16px;
   overflow: hidden;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
   transition:
     transform 0.3s ease,
     border-color 0.3s ease;
 }
 
-/* Retrofarger */
-
-.content-grid :is(.article-card, .review-card):nth-child(3n + 1) {
-  background-color: #a94e3c;
-}
-
-.content-grid :is(.article-card, .review-card):nth-child(3n + 2) {
-  background-color: #514569;
-}
-
-.content-grid :is(.article-card, .review-card):nth-child(3n) {
-  background-color: #686664;
-}
-
 /* Tekst og lenker */
 
-.content-grid :is(.article-card, .review-card) :is(h3, p, a) {
-  color: #fff5e8;
+.content-grid :is(.article-card, .review-card) :is(h3, p) {
+  color: var(--cinema-text);
 }
 
 .content-grid :is(.article-card, .review-card) a {
+  color: var(--cinema-accent);
   font-weight: bold;
   text-decoration-thickness: 1px;
   text-underline-offset: 5px;
+}
+
+.content-grid :is(.article-card, .review-card) a:hover {
+  color: var(--cinema-accent-hover);
+  text-decoration-thickness: 2px;
+}
+
+.content-grid :is(.article-card, .review-card) a:focus-visible {
+  outline: 2px solid var(--cinema-accent);
+  outline-offset: 4px;
 }
 
 /* Bilder */
@@ -48,16 +46,18 @@
   height: 300px;
   object-fit: cover;
   margin-bottom: 1.5rem;
-  border: 1px solid rgba(255, 248, 237, 0.5);
-  border-radius: 16px;
+  border: 1px solid var(--cinema-border);
+  border-radius: 12px;
 }
 
-/* Hover-effekt */
+/* Hover-effekt på kortene */
 
 .content-grid :is(.article-card, .review-card):hover {
-  transform: translateY(-5px) rotate(-0.5deg);
-  border-color: #fff5e8;
+  transform: translateY(-4px);
+  border-color: var(--cinema-accent);
 }
+
+/* Tilgjengelighet: redusert bevegelse */
 
 @media (prefers-reduced-motion: reduce) {
   .content-grid :is(.article-card, .review-card) {
