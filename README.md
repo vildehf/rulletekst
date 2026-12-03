@@ -21,13 +21,19 @@ Innholdet administreres gjennom Payload CMS.
 
 ## Funksjonalitet
 
-- Forside med redigerbare blokker som kan flyttes i Payload CMS
+- Forside med redigerbare blokker som kan legges til, fjernes og flyttes i Payload CMS
+- Mulighet for flere filmkveldsbannere på forsiden
 - Artikkeloversikt og egne artikkelsider
-- Filmanmeldelser med terningkast og filminformasjon
-- Bilder i artikler og anmeldelser
+- Filmanmeldelser med terningkast og faktaboks
+- Paginering av artikler og filmanmeldelser
+- Automatisk generering av slug
+- Bilder i artikkel- og anmeldelsestekster
 - Filmkvelder med påmeldingsskjema
+- Bekreftelse ved vellykket påmelding
 - Kontroll som hindrer dobbeltpåmelding til samme filmkveld
-- Forfatterinformasjon og publiseringsdato
+- Stengt påmelding til tidligere filmkvelder
+- Tilgangskontroll for påmeldingsopplysninger
+- Forfatterinformasjon med profilbilde og publiseringsdato
 - Navigasjon mellom sidene
 - Responsivt design tilpasset mobil og desktop
 
