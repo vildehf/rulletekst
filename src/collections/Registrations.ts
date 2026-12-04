@@ -3,6 +3,11 @@ import { ValidationError, CollectionConfig } from 'payload'
 export const Registrations: CollectionConfig = {
   slug: 'registrations',
 
+  labels: {
+    singular: 'Påmelding',
+    plural: 'Påmeldinger',
+  },
+
   admin: {
     useAsTitle: 'name',
   },
@@ -103,6 +108,7 @@ export const Registrations: CollectionConfig = {
     {
       name: 'event',
       type: 'relationship',
+      label: 'Filmkveld',
       relationTo: 'events',
       required: true,
     },

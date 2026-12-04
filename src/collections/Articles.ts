@@ -4,6 +4,11 @@ import { slugField } from 'payload'
 export const Articles: CollectionConfig = {
   slug: 'articles',
 
+  labels: {
+    singular: 'Artikkel',
+    plural: 'Artikler',
+  },
+
   admin: {
     useAsTitle: 'title',
   },

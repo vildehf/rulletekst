@@ -3,6 +3,11 @@ import { slugField, type CollectionConfig } from 'payload'
 export const Reviews: CollectionConfig = {
   slug: 'reviews',
 
+  labels: {
+    singular: 'Filmanmeldelse',
+    plural: 'Filmanmeldelser',
+  },
+
   admin: {
     useAsTitle: 'title',
   },

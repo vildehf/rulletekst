@@ -2,9 +2,16 @@ import type { CollectionConfig } from 'payload'
 
 export const Media: CollectionConfig = {
   slug: 'media',
+
+  labels: {
+    singular: 'Medium',
+    plural: 'Medier',
+  },
+
   access: {
     read: () => true,
   },
+
   fields: [
     {
       name: 'alt',
@@ -13,5 +20,6 @@ export const Media: CollectionConfig = {
       required: true,
     },
   ],
+
   upload: true,
 }

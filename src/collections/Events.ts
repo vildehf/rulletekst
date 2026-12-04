@@ -3,6 +3,11 @@ import { slugField, type CollectionConfig } from 'payload'
 export const Events: CollectionConfig = {
   slug: 'events',
 
+  labels: {
+    singular: 'Filmkveld',
+    plural: 'Filmkvelder',
+  },
+
   admin: {
     useAsTitle: 'title',
   },
