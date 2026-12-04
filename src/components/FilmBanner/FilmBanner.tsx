@@ -1,4 +1,5 @@
 import './FilmBanner.css'
+import Link from 'next/link'
 
 type FilmBannerProps = {
   title: string
@@ -20,9 +21,9 @@ export default function FilmBanner({ title, description, slug, image }: FilmBann
         <p>{description}</p>
 
         {slug && (
-          <a href={`/filmkvelder/${slug}`} className="film-button">
+          <Link href={`/filmkvelder/${slug}`} className="film-button">
             Meld deg på filmkvelden
-          </a>
+          </Link>
         )}
       </div>
     </section>

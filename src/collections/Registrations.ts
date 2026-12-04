@@ -84,7 +84,7 @@ export const Registrations: CollectionConfig = {
     {
       name: 'name',
       type: 'text',
-      label: 'Fornavn og Etternavn',
+      label: 'Fornavn og etternavn',
       required: true,
     },
     {
@@ -96,6 +96,7 @@ export const Registrations: CollectionConfig = {
     {
       name: 'age',
       type: 'number',
+      label: 'Alder',
       required: true,
       min: 0,
     },

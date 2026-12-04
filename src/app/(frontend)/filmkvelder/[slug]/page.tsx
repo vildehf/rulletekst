@@ -1,7 +1,7 @@
 import { getPayload } from 'payload'
 import config from '@payload-config'
 import { notFound } from 'next/navigation'
-import RegistrationForm from '@/components/RegistrationForm/RegistratonForm'
+import RegistrationForm from '@/components/RegistrationForm/RegistrationForm'
 import { getImage } from '@/utils/getImage'
 
 export const dynamic = 'force-dynamic'

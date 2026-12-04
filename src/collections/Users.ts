@@ -13,6 +13,7 @@ export const Users: CollectionConfig = {
     {
       name: 'name',
       type: 'text',
+      label: 'Navn',
     },
     {
       name: 'profileImage',
