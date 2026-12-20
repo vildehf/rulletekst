@@ -2,17 +2,20 @@
 
 **Filmen er slutt. Samtalen begynner.**
 
+![Forsiden til Filmklubben Rulletekst](docs/screenshots/forside.png)
+
 ## Om prosjektet
 
-Filmklubben Rulletekst er en nettside utviklet som et eksamensprosjekt høsten 2026.
+Filmklubben Rulletekst er en nettside utviklet som et eksamensprosjekt i frontendutvikling høsten 2026.
 
 Nettsiden lar besøkende lese filmartikler, se filmanmeldelser og melde seg på kommende filmkvelder.
 
-Innholdet administreres gjennom Payload CMS.
+Prosjektet kombinerer frontendutvikling, innholdsmodellering, databaseintegrasjon og administrasjon gjennom Payload CMS.
 
 ## Teknologier
 
-- Next.js og React
+- Next.js
+- React
 - TypeScript
 - Payload CMS
 - PostgreSQL
@@ -21,7 +24,7 @@ Innholdet administreres gjennom Payload CMS.
 
 ## Funksjonalitet
 
-- Forside med redigerbare blokker som kan legges til, fjernes og flyttes i Payload CMS
+- Dynamisk forside med redigerbare innholdsblokker
 - Mulighet for flere filmkveldsbannere på forsiden
 - Artikkeloversikt og egne artikkelsider
 - Filmanmeldelser med terningkast og faktaboks
@@ -30,12 +33,48 @@ Innholdet administreres gjennom Payload CMS.
 - Bilder i artikkel- og anmeldelsestekster
 - Filmkvelder med påmeldingsskjema
 - Bekreftelse ved vellykket påmelding
-- Kontroll som hindrer dobbeltpåmelding til samme filmkveld
+- Validering mot dobbeltpåmelding til samme filmkveld
 - Stengt påmelding til tidligere filmkvelder
 - Tilgangskontroll for påmeldingsopplysninger
 - Forfatterinformasjon med profilbilde og publiseringsdato
-- Navigasjon mellom sidene
 - Responsivt design tilpasset mobil og desktop
+
+## Tekniske løsninger
+
+- Gjenbrukbare React-komponenter med TypeScript
+- Dynamiske ruter for artikler, filmanmeldelser og filmkvelder
+- Collections, globals og relasjoner i Payload CMS
+- Fleksibel innholdsmodellering med forsideblokker
+- Skjemahåndtering og validering på serveren
+- Tilgangskontroll for administrasjon av påmeldinger
+- PostgreSQL-database i Docker-container
+- Miljøvariabler for databasekonfigurasjon og hemmelige verdier
+
+## Skjermbilder
+
+### Filmanmeldelse
+
+Filmanmeldelser med terningkast, faktaboks og informasjon om filmen.
+
+![Filmanmeldelse med faktaboks](docs/screenshots/filmanmeldelse.png)
+
+### Påmelding til filmkveld
+
+Påmeldingsskjema med validering og tilbakemelding til brukeren.
+
+![Påmeldingsskjema](docs/screenshots/filmkveld.png)
+
+### Responsivt design
+
+Nettsiden er tilpasset både mobil og desktop.
+
+<img src="docs/screenshots/mobil.png" alt="Mobilversjon av forsiden" width="320">
+
+### Payload CMS
+
+Administrasjon av artikler, filmanmeldelser, filmkvelder, brukere, påmeldinger og forsideinnhold.
+
+![Administrasjonspanel i Payload CMS](docs/screenshots/payload-cms.png)
 
 ## Slik starter du prosjektet lokalt
 
@@ -49,11 +88,17 @@ Anbefalt Node-versjon er angitt i `package.json`.
 
 Åpne terminalen i prosjektmappen og kjør:
 
-`npm ci`
+```bash
+npm ci
+```
 
 ### 3. Konfigurer miljøvariabler
 
-Lag en fil som heter `.env`, basert på `.env.example`.
+Opprett en lokal `.env`-fil:
+
+```bash
+cp .env.example .env
+```
 
 Fyll inn egne verdier for:
 
@@ -64,17 +109,21 @@ Fyll inn egne verdier for:
 
 `DATABASE_URL` er allerede konfigurert i eksempelfilen for lokal utvikling.
 
-Den originale `.env`-filen følger ikke med leveransen av sikkerhetshensyn.
+Den originale `.env`-filen er ikke inkludert av sikkerhetshensyn.
 
 ### 4. Start databasen
 
 Start Docker Desktop og kjør:
 
-`docker compose up -d`
+```bash
+docker compose up -d
+```
 
 ### 5. Start utviklingsserveren
 
-`npm run dev`
+```bash
+npm run dev
+```
 
 ### 6. Åpne prosjektet
 
@@ -93,13 +142,13 @@ Du får deretter tilgang til adminpanelet og kan opprette innhold.
 
 Prosjektet bruker PostgreSQL gjennom Docker.
 
-Databaseinnholdet følger ikke med eksamensleveransen. Ved oppstart med en ny database vil derfor artikler, filmanmeldelser, filmkvelder, brukere og forsideinnhold være tomme.
+Eksisterende databaseinnhold er ikke inkludert i repositoriet. Ved oppstart med en ny database vil derfor artikler, filmanmeldelser, filmkvelder, brukere og forsideinnhold være tomme.
 
 Collections, felter, relasjoner og forsideblokker er definert i kildekoden.
 
 Nytt innhold kan opprettes gjennom Payload CMS. For å vise innhold på forsiden må ønskede blokker legges til under «Forside» i adminpanelet.
 
-Demonstrasjonsvideoen viser nettsiden og adminpanelet med eksisterende innhold.
+Skjermbildene ovenfor viser prosjektet med eksempelinnhold.
 
 ## Administrasjon
 
